@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Analu Flores e Cestas · Várzea Paulista</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Urbanist:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--tinta:#1c0d12;--vinho:#3a0d1c;--rosa:#d6247f;--verm:#c1121f;--creme:#fbf3ea;--pad:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Urbanist,sans-serif;background:var(--creme);color:var(--tinta);font-size:17px;line-height:1.5;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Abril Fatface',serif;font-weight:400;line-height:1.02}
+.w{padding:56px var(--pad)}
+.btn{display:inline-block;padding:15px 24px;font-weight:800;text-decoration:none;background:var(--verm);color:#fff;border-radius:4px}
+.btn.claro{background:var(--creme);color:var(--vinho)}
+.topo{background:var(--vinho);color:var(--creme)}
+.topo .foto{aspect-ratio:16/11;overflow:hidden}.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:34px var(--pad) 44px}
+.topo small{letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#f4b896;font-size:13px}
+.topo h1{font-size:clamp(46px,13vw,92px);margin:12px 0 14px}
+.topo p{max-width:30ch;margin-bottom:24px;font-size:19px}
+.faixa{background:var(--rosa);color:#fff;padding:18px var(--pad);text-align:center;font-weight:800;font-size:19px}
+.sec h2{font-size:clamp(36px,10vw,64px);margin-bottom:10px}
+.sec>p.lead{max-width:36ch;margin-bottom:30px}
+.folha{background:var(--bg);color:var(--fg);padding:26px var(--pad) 34px;margin:0 calc(var(--pad)*-1) 0}
+.folha .pic{max-width:420px;margin:0 auto;transform:rotate(-1.5deg);box-shadow:0 14px 30px #0003;aspect-ratio:3/4;overflow:hidden;border:8px solid #fffdf8}
+.folha:nth-child(even) .pic{transform:rotate(1.5deg)}
+.folha .pic img{width:100%;height:100%;object-fit:cover}
+.folha .tx{max-width:420px;margin:26px auto 0}
+.folha .num{font-weight:800;letter-spacing:.14em;font-size:14px;opacity:.8}
+.folha h3{font-size:36px;margin:4px 0 8px}
+.folha p{margin-bottom:18px}
+.peco{display:inline-block;padding:14px 22px;font-weight:800;text-decoration:none;background:var(--fg);color:var(--bg);border-radius:4px}
+.loja{background:var(--verm);color:#fff}
+.loja .g{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.loja img{width:100%;aspect-ratio:4/5;object-fit:cover;border:8px solid #fffdf8}
+.loja h2{font-size:clamp(36px,10vw,60px);margin-bottom:12px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.gal img:nth-child(1){grid-column:1/-1;aspect-ratio:4/3}
+.dep{background:var(--vinho);color:var(--creme)}
+.dep figure{background:var(--rosa);color:#fff;padding:26px 22px;margin-top:16px}
+.dep figure:nth-of-type(even){background:#f4b896;color:var(--vinho)}
+.dep blockquote{font-family:'Abril Fatface',serif;font-size:24px;line-height:1.2}
+.dep figcaption{margin-top:12px;font-weight:800;font-size:15px}
+.dep h2{color:#f4b896}
+.pedido{background:#b7a3e3;color:#1d1033}
+.pedido form{background:var(--creme);padding:22px;border-radius:4px;max-width:560px}
+fieldset{border:0;padding:0;margin-bottom:14px}legend{font-weight:800;margin-bottom:8px}
+fieldset label{display:inline-block;margin:0 6px 8px 0;padding:10px 14px;border:2px solid var(--tinta);border-radius:4px;font-weight:600}
+fieldset input{position:absolute;opacity:0}
+label:has(:checked){background:var(--verm);color:#fff;border-color:var(--verm)}
+label:has(:focus-visible){outline:3px solid var(--rosa);outline-offset:2px}
+form input[type=text]{width:100%;padding:12px;margin:6px 0 14px;border:2px solid var(--tinta);border-radius:4px;font:inherit;background:#fff}
+[data-msg]{background:#f1e6d8;padding:12px;margin-bottom:14px;font-size:16px}
+.duv details{border-top:2px solid var(--tinta);padding:16px 0}.duv details:last-child{border-bottom:2px solid var(--tinta)}
+.duv summary{font-weight:800;font-size:19px;cursor:pointer}.duv details p{margin-top:8px}
+.hor{background:var(--verm);color:#fff}
+.hor ul{list-style:none;padding:0;margin:14px 0 22px;max-width:420px}
+.hor li{display:flex;justify-content:space-between;border-bottom:1px solid #fff5;padding:9px 0;font-weight:600}
+footer{background:var(--tinta);color:#fff;padding:26px var(--pad) 110px;font-size:14px}
+.fix{position:fixed;left:14px;right:14px;bottom:14px;text-align:center;transform:translateY(170%);transition:transform .3s;z-index:9;box-shadow:0 8px 20px #0005}
+.fix.on{transform:none}
+@media(min-width:820px){
+ :root{--pad:max(40px,calc((100vw - 1100px)/2))}
+ .topo{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);min-height:640px;align-items:stretch}
+ .topo .foto{aspect-ratio:auto;order:2;min-height:100%}.topo .foto{order:1}.topo .tx{order:2;align-self:center}
+ .vit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+ .folha{margin:0}.folha:last-child{grid-column:1/-1}
+ .loja .g{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:40px}
+ .gal{grid-template-columns:repeat(3,minmax(0,1fr))}.gal img:nth-child(1){grid-column:span 1;aspect-ratio:3/4}
+ .dep .l{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.dep figure{margin:0}
+ .fix{display:none} .topo h1{font-size:clamp(46px,5vw,76px)}
+}
+@media(max-width:859px){#capa{width:100%!important;height:auto!important;aspect-ratio:1/1!important;object-fit:cover;object-position:35% 100%!important}header :has(>#capa){height:auto!important;aspect-ratio:auto!important;max-height:none!important}}
+</style></head><body>
+<header class="topo"><div class="foto" data-entra="foto"><div class="pic"><img id="capa" src="img/b.jpg" alt="Buquês de rosas pêssego e rosas brancas numa prateleira branca" style="object-position:50% 55%"></div></div>
+<div class="tx"><small data-abre="0">Floricultura · Várzea Paulista</small><h1 data-abre="1">Analu Flores e Cestas</h1><p data-abre="2">Cada buquê num papel de uma cor. Escolha o seu e peça pelo WhatsApp.</p>
+<div data-cta-topo data-abre="3"><a data-btn class="btn claro" target="_blank" rel="noopener" href="https://wa.me/5511934908411?text=Oi%2C%20Analu%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.">Pedir pelo WhatsApp</a></div></div></header>
+<div class="faixa">Nota 4,8 no Google · 123 avaliações</div>
+<section class="sec w"><h2>Uma folha de papel, um buquê</h2><p class="lead">Rosas, lírios, fitas e papéis de cor. Toque em pedir e a mensagem já vai pronta.</p>
+<div class="vit"><article class="folha" style="--bg:#c1121f;--fg:#fff" data-entra="foto"><div class="pic"><img src="img/f1.jpg" alt="Rosas vermelhas e brancas" loading="lazy"></div><div class="tx"><span class="num">01</span><h3>Rosas vermelhas e brancas</h3><p>Rosas vermelhas e brancas com folhagem, no papel vermelho.</p><a data-btn class="peco" target="_blank" rel="noopener" href="https://wa.me/5511934908411?text=Oi%2C%20Analu%21%20Vim%20pelo%20site%20e%20quero%20o%20buqu%C3%AA%20de%20rosas%20vermelhas%20e%20brancas.%20Qual%20o%20valor%3F">Pedir este buquê</a></div></article>
+<article class="folha" style="--bg:#f4b896;--fg:#2a0f12" data-entra="foto"><div class="pic"><img src="img/f2.jpg" alt="Rosas pêssego com fita branca" loading="lazy"></div><div class="tx"><span class="num">02</span><h3>Rosas pêssego com fita branca</h3><p>Rosas pêssego e astromélias, amarradas com fita branca.</p><a data-btn class="peco" target="_blank" rel="noopener" href="https://wa.me/5511934908411?text=Oi%2C%20Analu%21%20Vim%20pelo%20site%20e%20quero%20o%20buqu%C3%AA%20de%20rosas%20p%C3%AAssego%20com%20fita%20branca.%20Qual%20o%20valor%3F">Pedir este buquê</a></div></article>
+<article class="folha" style="--bg:#d6247f;--fg:#fff" data-entra="foto"><div class="pic"><img src="img/f3.jpg" alt="Lírios brancos" loading="lazy"></div><div class="tx"><span class="num">03</span><h3>Lírios brancos</h3><p>Lírios brancos e mosquitinho, no papel magenta.</p><a data-btn class="peco" target="_blank" rel="noopener" href="https://wa.me/5511934908411?text=Oi%2C%20Analu%21%20Vim%20pelo%20site%20e%20quero%20o%20buqu%C3%AA%20de%20l%C3%ADrios%20brancos.%20Qual%20o%20valor%3F">Pedir este buquê</a></div></article>
+<article class="folha" style="--bg:#b8895a;--fg:#fff" data-entra="foto"><div class="pic"><img src="img/f4.jpg" alt="Rosas pink" loading="lazy"></div><div class="tx"><span class="num">04</span><h3>Rosas pink</h3><p>Rosas pink no papel vermelho e kraft.</p><a data-btn class="peco" target="_blank" rel="noopener" href="https://wa.me/5511934908411?text=Oi%2C%20Analu%21%20Vim%20pelo%20site%20e%20quero%20o%20buqu%C3%AA%20de%20rosas%20pink.%20Qual%20o%20valor%3F">Pedir este buquê</a></div></article>
+<article class="folha" style="--bg:#b7a3e3;--fg:#1d1033" data-entra="foto"><div class="pic"><img src="img/f5.jpg" alt="Rosas brancas com fita lilás" loading="lazy"></div><div class="tx"><span class="num">05</span><h3>Rosas brancas com fita lilás</h3><p>Rosas brancas, mosquitinho e folhas, com fita lilás.</p><a data-btn class="peco" target="_blank" rel="noopener" href="https://wa.me/5511934908411?text=Oi%2C%20Analu%21%20Vim%20pelo%20site%20e%20quero%20o%20buqu%C3%AA%20de%20rosas%20brancas%20com%20fita%20lil%C3%A1s.%20Qual%20o%20valor%3F">Pedir este buquê</a></div></article>
+</div></section>
+<section class="loja w"><div class="g"><div data-entra="foto"><div class="pic"><img src="img/f0.jpg" alt="Prateleiras brancas com cestas, ursinhos e vasos"></div></div>
+<div><h2>A loja</h2><p data-palavras>Prateleiras brancas com cestas embrulhadas em celofane, ursinhos de pelúcia, vasos e arranjos, na Avenida Fernão Dias Paes Leme, no Centro de Várzea Paulista.</p><p style="margin-top:14px">Além dos buquês, tem cestas e ursinhos para presentear.</p></div></div></section>
+<section class="w"><h2 style="font-family:'Abril Fatface';font-size:clamp(36px,10vw,60px);margin-bottom:20px">De pertinho</h2><div class="gal"><img src="img/c.jpg" alt="Cesta com laço rosa, ursinhos e buquê de lírios na prateleira"><img src="img/f2.jpg" alt="Rosas pêssego com fita branca" style="object-position:50% 20%"><img src="img/f3.jpg" alt="Lírios brancos em papel magenta" style="object-position:50% 60%"><img src="img/f1.jpg" alt="Rosas vermelhas e brancas" style="object-position:50% 30%"><img src="img/f5.jpg" alt="Rosas brancas com fita lilás" style="object-position:50% 70%"></div></section>
+<section class="dep w"><h2>Quem já pediu</h2><div class="l"><figure data-entra="sobe"><blockquote>“Já comprei os buquês antes, e sempre saio muito satisfeito com o serviço prestado!”</blockquote><figcaption>Rian G. · 5 estrelas no Google</figcaption></figure><figure data-entra="sobe"><blockquote>“Experiência incrível, o atendimento foi rapidinho e a entrega também! Minha mãe amou o presente!”</blockquote><figcaption>Vitória C. · 5 estrelas no Google</figcaption></figure><figure data-entra="sobe"><blockquote>“Incrível, buquês e arranjos muito lindos e um serviço de entrega e atendimento impecável.”</blockquote><figcaption>Diego P. · 5 estrelas no Google</figcaption></figure><figure data-entra="sobe"><blockquote>“Ótimo atendimento, comprei um arranjo maravilhoso e pedi para entregar, foi entregue no horário combinado e a pessoa que recebeu amou !!”</blockquote><figcaption>Sirlei F. · 5 estrelas no Google</figcaption></figure></div></section>
+<section class="pedido w" id="pedido"><h2 style="font-family:'Abril Fatface';font-size:clamp(36px,10vw,60px);margin-bottom:18px">Monte o seu pedido</h2>
+<form data-pedido="5511934908411" data-oi="Oi, Analu! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais as opções e o valor?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="buquê de rosas" checked>buquê de rosas</label><label><input type="checkbox" value="buquê de lírios">buquê de lírios</label><label><input type="checkbox" value="arranjo">arranjo</label><label><input type="checkbox" value="cesta">cesta</label><label><input type="checkbox" value="ursinho">ursinho</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quem, cor do papel">
+<p data-msg aria-live="polite">Oi, Analu! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5511934908411" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="duv w"><h2 style="font-family:'Abril Fatface';font-size:clamp(36px,10vw,60px);margin-bottom:20px">Dúvidas</h2>
+<details><summary>Como faço o pedido?</summary><p>Escolha o buquê, toque em pedir ou monte o pedido acima, e a conversa abre no WhatsApp.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp.</p></details>
+<details><summary>Fazem entrega?</summary><p>Pergunte no WhatsApp. Clientes no Google contam que receberam a entrega no horário combinado.</p></details>
+<details><summary>Posso pedir outras flores no buquê?</summary><p>Pergunte no WhatsApp. Uma cliente relatou que pediu outros arranjos num buquê e recebeu opções.</p></details>
+<details><summary>Qual o horário?</summary><p>Segunda a sexta, das 8h às 17h. Sábado, das 9h às 12h. Domingo fechado.</p></details>
+<details><summary>Dá para ir até a loja?</summary><p>Sim: Av. Fernão Dias Paes Leme, 613, Centro, Várzea Paulista.</p></details></section>
+<section class="hor w"><h2 style="font-family:'Abril Fatface';font-size:clamp(36px,10vw,60px)">Horário e endereço</h2>
+<ul><li><span>Segunda a sexta</span><span>8h às 17h</span></li><li><span>Sábado</span><span>9h às 12h</span></li><li><span>Domingo</span><span>Fechado</span></li></ul>
+<p>Av. Fernão Dias Paes Leme, 613<br>Centro, Várzea Paulista - SP, 13220-001</p><p style="margin:16px 0 22px">WhatsApp (11) 93490-8411</p>
+<a data-btn class="btn claro" target="_blank" rel="noopener" href="https://maps.google.com/?cid=13050316240033312122">Ver no mapa</a></section>
+<footer>Analu Flores e Cestas · Várzea Paulista</footer>
+<a data-btn class="btn fix" id="fix" target="_blank" rel="noopener" href="https://wa.me/5511934908411?text=Oi%2C%20Analu%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.">Pedir pelo WhatsApp</a>
+<script src="kit.js" defer></script>
+<script>addEventListener('scroll',()=>document.getElementById('fix').classList.toggle('on',scrollY>700),{passive:true})</script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
